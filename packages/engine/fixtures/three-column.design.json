@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "three-column",
+  "artboard": { "width": 1440, "height": 560, "background": "#ffffff" },
+  "nodes": {
+    "n1": {
+      "id": "n1",
+      "type": "text",
+      "name": "heading",
+      "x": 120, "y": 88, "w": 1200, "h": 40,
+      "content": "Everything you need",
+      "sizing": { "width": "fill", "height": "hug" },
+      "style": { "color": "#0f172a", "fontSize": 32, "fontWeight": 600, "lineHeight": 1.25, "align": "center" }
+    },
+    "n2": {
+      "id": "n2",
+      "type": "rect",
+      "name": "card-1",
+      "x": 120, "y": 192, "w": 380, "h": 240,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#e2e8f0", "radius": 12 }
+    },
+    "n3": {
+      "id": "n3",
+      "type": "rect",
+      "name": "card-2",
+      "x": 530, "y": 192, "w": 380, "h": 240,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#e2e8f0", "radius": 12 }
+    },
+    "n4": {
+      "id": "n4",
+      "type": "rect",
+      "name": "card-3",
+      "x": 940, "y": 192, "w": 380, "h": 240,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#e2e8f0", "radius": 12 }
+    }
+  },
+  "order": ["n1", "n2", "n3", "n4"]
+}

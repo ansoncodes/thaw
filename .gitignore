@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Vite / Vitest caches
+.vite/
+.vitest/
+vite.config.*.timestamp-*
+vitest.config.*.timestamp-*
+
+# Test artifacts
+coverage/
+*.lcov
+
+# Verification loop (week 4). The Playwright renders and pixel diffs are
+# regenerated on every run; the fixtures and their expected trees are NOT
+# artifacts and must stay committed.
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+**/__diff_output__/
+*.actual.png
+*.diff.png
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

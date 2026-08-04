@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "sidebar-content",
+  "artboard": { "width": 1440, "height": 744, "background": "#ffffff" },
+  "nodes": {
+    "n1": {
+      "id": "n1",
+      "type": "text",
+      "name": "nav-overview",
+      "x": 64, "y": 64, "w": 180, "h": 24,
+      "content": "Overview",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#0f172a", "fontSize": 15, "fontWeight": 600, "lineHeight": 1.5, "align": "left" }
+    },
+    "n2": {
+      "id": "n2",
+      "type": "text",
+      "name": "nav-projects",
+      "x": 64, "y": 112, "w": 180, "h": 24,
+      "content": "Projects",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 400, "lineHeight": 1.5, "align": "left" }
+    },
+    "n3": {
+      "id": "n3",
+      "type": "text",
+      "name": "nav-activity",
+      "x": 64, "y": 160, "w": 180, "h": 24,
+      "content": "Activity",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 400, "lineHeight": 1.5, "align": "left" }
+    },
+    "n4": {
+      "id": "n4",
+      "type": "text",
+      "name": "nav-reports",
+      "x": 64, "y": 208, "w": 180, "h": 24,
+      "content": "Reports",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 400, "lineHeight": 1.5, "align": "left" }
+    },
+    "n5": {
+      "id": "n5",
+      "type": "text",
+      "name": "nav-settings",
+      "x": 64, "y": 256, "w": 180, "h": 24,
+      "content": "Settings",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 400, "lineHeight": 1.5, "align": "left" }
+    },
+    "n6": {
+      "id": "n6",
+      "type": "rect",
+      "name": "content-panel",
+      "x": 340, "y": 64, "w": 980, "h": 616,
+      "sizing": { "width": "fill", "height": "fill" },
+      "style": { "fill": "#f1f5f9", "radius": 12 }
+    }
+  },
+  "order": ["n1", "n2", "n3", "n4", "n5", "n6"]
+}

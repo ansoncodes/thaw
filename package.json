@@ -1,0 +1,16 @@
+{
+  "name": "thaw",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Converting absolute positions into semantic responsive layout",
+  "scripts": {
+    "dev": "pnpm --filter @thaw/editor dev",
+    "build": "pnpm --filter @thaw/editor build",
+    "test": "pnpm --recursive --no-bail test",
+    "typecheck": "pnpm --recursive --no-bail typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

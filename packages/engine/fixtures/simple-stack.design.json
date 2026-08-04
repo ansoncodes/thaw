@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "simple-stack",
+  "artboard": { "width": 1440, "height": 760, "background": "#ffffff" },
+  "nodes": {
+    "n1": {
+      "id": "n1",
+      "type": "text",
+      "name": "heading",
+      "x": 120, "y": 96, "w": 560, "h": 44,
+      "content": "Ship it before you polish it",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#0f172a", "fontSize": 36, "fontWeight": 700, "lineHeight": 1.2, "align": "left" }
+    },
+    "n2": {
+      "id": "n2",
+      "type": "text",
+      "name": "subheading",
+      "x": 120, "y": 156, "w": 560, "h": 28,
+      "content": "Three sections, one column, no surprises.",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 18, "fontWeight": 400, "lineHeight": 1.5, "align": "left" }
+    },
+    "n3": {
+      "id": "n3",
+      "type": "rect",
+      "name": "band-1",
+      "x": 120, "y": 232, "w": 1200, "h": 120,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#f1f5f9", "radius": 12 }
+    },
+    "n4": {
+      "id": "n4",
+      "type": "rect",
+      "name": "band-2",
+      "x": 120, "y": 376, "w": 1200, "h": 120,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#f1f5f9", "radius": 12 }
+    },
+    "n5": {
+      "id": "n5",
+      "type": "rect",
+      "name": "band-3",
+      "x": 120, "y": 520, "w": 1200, "h": 120,
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "fill": "#f1f5f9", "radius": 12 }
+    }
+  },
+  "order": ["n1", "n2", "n3", "n4", "n5"]
+}

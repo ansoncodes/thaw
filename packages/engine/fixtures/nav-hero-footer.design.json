@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "name": "nav-hero-footer",
+  "artboard": { "width": 1440, "height": 900, "background": "#ffffff" },
+  "nodes": {
+    "n1": {
+      "id": "n1",
+      "type": "rect",
+      "name": "logo",
+      "x": 120, "y": 32, "w": 120, "h": 32,
+      "sizing": { "width": "fixed", "height": "fixed" },
+      "style": { "fill": "#0f172a", "radius": 6 }
+    },
+    "n2": {
+      "id": "n2",
+      "type": "text",
+      "name": "nav-product",
+      "x": 1000, "y": 38, "w": 80, "h": 20,
+      "content": "Product",
+      "sizing": { "width": "hug", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 500, "lineHeight": 1.4, "align": "left" }
+    },
+    "n3": {
+      "id": "n3",
+      "type": "text",
+      "name": "nav-pricing",
+      "x": 1100, "y": 38, "w": 80, "h": 20,
+      "content": "Pricing",
+      "sizing": { "width": "hug", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 500, "lineHeight": 1.4, "align": "left" }
+    },
+    "n4": {
+      "id": "n4",
+      "type": "text",
+      "name": "nav-signin",
+      "x": 1200, "y": 38, "w": 120, "h": 20,
+      "content": "Sign in",
+      "sizing": { "width": "hug", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 15, "fontWeight": 500, "lineHeight": 1.4, "align": "left" }
+    },
+    "n5": {
+      "id": "n5",
+      "type": "text",
+      "name": "hero-heading",
+      "x": 120, "y": 220, "w": 700, "h": 120,
+      "content": "Turn a drawing into a layout",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#0f172a", "fontSize": 56, "fontWeight": 700, "lineHeight": 1.1, "align": "left" }
+    },
+    "n6": {
+      "id": "n6",
+      "type": "text",
+      "name": "hero-sub",
+      "x": 120, "y": 364, "w": 640, "h": 56,
+      "content": "Thaw reads absolute positions and gives back semantic, responsive HTML.",
+      "sizing": { "width": "fixed", "height": "hug" },
+      "style": { "color": "#475569", "fontSize": 18, "fontWeight": 400, "lineHeight": 1.6, "align": "left" }
+    },
+    "n7": {
+      "id": "n7",
+      "type": "rect",
+      "name": "hero-cta",
+      "x": 120, "y": 452, "w": 200, "h": 56,
+      "sizing": { "width": "fixed", "height": "fixed" },
+      "style": { "fill": "#2563eb", "radius": 10 }
+    },
+    "n8": {
+      "id": "n8",
+      "type": "image",
+      "name": "hero-image",
+      "x": 920, "y": 200, "w": 400, "h": 340,
+      "src": "",
+      "sizing": { "width": "fill", "height": "fixed" },
+      "style": { "radius": 16, "fit": "cover" }
+    },
+    "n9": {
+      "id": "n9",
+      "type": "text",
+      "name": "footer-legal",
+      "x": 120, "y": 820, "w": 400, "h": 20,
+      "content": "© 2026 Thaw",
+      "sizing": { "width": "hug", "height": "hug" },
+      "style": { "color": "#94a3b8", "fontSize": 14, "fontWeight": 400, "lineHeight": 1.4, "align": "left" }
+    },
+    "n10": {
+      "id": "n10",
+      "type": "text",
+      "name": "footer-links",
+      "x": 1100, "y": 820, "w": 220, "h": 20,
+      "content": "Privacy · Terms",
+      "sizing": { "width": "hug", "height": "hug" },
+      "style": { "color": "#94a3b8", "fontSize": 14, "fontWeight": 400, "lineHeight": 1.4, "align": "right" }
+    }
+  },
+  "order": ["n1", "n2", "n3", "n4", "n5", "n6", "n7", "n8", "n9", "n10"]
+}
